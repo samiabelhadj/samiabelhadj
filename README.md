@@ -1,49 +1,64 @@
 <div align="center">
 
-<!-- Animated banner - swap text/colors as you like at capsule-render -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=180&section=header&text=Hello,%20I'm%20Samia%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
 </div>
 
 ### 👩‍💻 About Me
 
-- 🎓 Computer Science student at the **Higher School of Computer Science (ESI-SBA)**, Sidi Bel Abbès
-- 💻 Specializing in **front-end, back-end, and mobile development**
-- 📱 Mobile development with **Flutter**
-- 🚀 Projects I've built: **ConcoursDoctor** (doctoral exam management website), **TravelTrack** (travel tracking system), an **intelligent waste management system**, a **Quizzy** quiz app, and a **surveillance app**
-- 🌱 Learning: TypeScript, React, Node.js
-- 📫 Reach me at **s.belhadj@esi-sba.dz**
-- 🌍 Languages: French, Arabic, English
+- 🎓 Third-year **Artificial Intelligence** student at **ECE Paris** (engineering school)
+- 📊 Projects in **data mining and machine learning**: data cleaning, regression, classification, clustering and anomaly detection
+- 🛠️ I also build and deploy applications (Flask, Linux, Docker) and have worked as a freelance web and mobile developer
+- 🤖 Interested in generative AI and building intelligent applications
+- 🌍 Languages: Arabic (native), French (fluent), English (fluent / technical)
 
 <div align="center">
 
 ### 🌐 Other Ways to Reach Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samia-belhadj-765042373)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s.belhadj@esi-sba.dz)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samiabelhdj04@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samiabelhadj)
 
 </div>
 
 ---
 
-### 🚀 Languages & Technologies
+### 🚀 Projects
+
+- 🏨 **Hotel chain optimization (data mining)**: cleaned 940 bookings, predicted nightly price with linear regression (typical error of 20 EUR vs 106 EUR for a single price), predicted cancellations with kNN, segmented stays into 4 types with k-means, detected abnormal bookings (DBSCAN, IQR)
+- 😀 **Facial emotion classification (FER2013)**: 7 classes, PCA and multinomial logistic regression, 37.8% test accuracy vs 25.3% for the majority-class baseline
+- ⚡ **GridMind AI** (hackathon): anomaly detection and overload prediction up to 2 hours ahead on a simulated 6-zone power grid, with a real-time dashboard
+- 🏆 **Alpha AI**: 36-hour machine learning competition, 4th place in a team of 5
+- 🍓 **Web application on Raspberry Pi 5**: secured Linux server, Flask app deployed with Gunicorn, systemd and Nginx
+- 💬 **Local AI assistant**: Streamlit chat connected to a local LLM through Ollama, deployed with Docker Compose
+- 📅 **Booking API**: designed, deployed and documented
+
+---
+
+### 🧰 Languages & Technologies
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,java,py,html,css" />
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,html,css" />
 
-**Frontend**
+**Data & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=pytorch,pandas,numpy" />
 
-**Mobile**
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=flutter,dart" />
+**Databases**
 
-**Backend & Databases**
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+**Systems, Web & Deployment**
+
+<img src="https://skillicons.dev/icons?i=linux,debian,bash,nginx,flask,react,nodejs,docker" />
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 **Tools**
 
